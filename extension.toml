@@ -9,7 +9,7 @@
 [extension]
 id = "tiktok"
 name = "TikTok"
-version = "0.3.0"
+version = "0.3.1"
 publisher = "jamescalam"
 summary = "Send videos to a TikTok account, as drafts in its inbox or direct posts, made 9:16 and trimmed for TikTok first; nothing goes up without the owner's yes."
 node = ">=0.6,<1"
